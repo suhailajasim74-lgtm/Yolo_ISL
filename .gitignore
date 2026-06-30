@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venvnew/
+.venvnew/
+env/
+yoloenv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# YOLO outputs
+runs/
+
+# Model weights (optional - remove if you WANT to upload them)
+*.pt
+
+# Dataset (optional - remove if you WANT to upload the dataset)
+datasets/
+data/images/
+data/labels/
+
+# Temporary files
+*.tmp
+*.cache
